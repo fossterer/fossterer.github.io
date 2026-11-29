@@ -2,7 +2,8 @@
 
 |Last Modified Date|Path|
 |--|--|
-|Sat Nov 28 2026|[Web Development Series - Part 7 - 2 Astro Blogs, Contanerized with Docker](web-development-series-part-7.md)|
+|Sun Nov 29 2026|[Web Development Series - Part 8 - Turning Dockerfile into Docker Compose](web-development-series-part-8.md)|
+|Sat Nov 28 2026|[Web Development Series - Part 7 - 2 Astro Blogs, Containerized with Docker](web-development-series-part-7.md)|
 |Thu Nov 12 2026|[Hosting Services Series - Part 9 - Architecture Diagram](hosting-services-series-part-9.md)|
 |Thu Nov 12 2026|[Bookmark - Simple Networking paper from Google measuring latency](https://cloud.google.com/blog/products/networking/using-netperf-and-ping-to-measure-network-latency)
 |Thu Nov 12 2026|[How to get out of Google Services - Part 2 - Still with same Google account for 3 reasons](how-to-get-out-of-google-services-part-2.md)|
@@ -52,6 +53,9 @@
 
 |Last Modified Date|Path|
 |--|--|
+|Mon Nov 13 2022|[Git series: Do I rebase my branch with mine or merge the mainline into mine? (Part-1)](git-series-part-1.md)|
+|Mon Nov 13 2022|[Programming Series: To async or not to async - That is the question (Part-1)](programming-series-part-1.md)|
+|Mon Nov 13 2022|[TIL series: IPV4 vs IPV6](til-series-part-1.md)|
 |Sun Oct 30 2022|[Life of a car series: It's 8 years! And your car just won't start (Part-1)](life-of-a-car-series-part-1.md)|
 |Wed Feb 23 2022|[Veggie Burger Recipe](veggie-burger-recipe.md)|
 
